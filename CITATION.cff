@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated paper."
+type: software
+title: "CS Student Feedback Multimodal ML Framework"
+abstract: >
+  A leakage-free multimodal machine learning and NLP framework for
+  predicting instructor quality from Computer Science student feedback surveys.
+  Includes data augmentation pipeline, hybrid model architectures, and
+  modern NLP baseline comparisons.
+authors:
+  - name: Md. Mazid-Ul-Haque
+    affiliation: "American International University-Bangladesh"
+repository-code: "https://github.com/username/cs-feedback-multimodal"
+license: MIT
+version: "1.0.0"
+date-released: "2025-04-01"
+keywords:
+  - educational data mining
+  - instructor quality prediction
+  - multimodal machine learning
+  - NLP
+  - LDA
+  - Sentence-BERT
+  - data augmentation
+  - CS education
